@@ -5,6 +5,7 @@ import io.github.aerdionmus.linesim.engine.SimDuration;
 import io.github.aerdionmus.linesim.engine.SimTime;
 import io.github.aerdionmus.linesim.random.ExponentialSampler;
 import io.github.aerdionmus.linesim.random.RandomStreams;
+import io.github.aerdionmus.linesim.simulation.SimulationRunner;
 
 import java.util.ArrayDeque;
 import java.util.Objects;
@@ -16,7 +17,7 @@ import java.util.Optional;
  * <p>Each invocation of {@link #run()} creates fresh event and random-stream state from the
  * configured seed, making repeated runs reproducible.</p>
  */
-public final class MM1Simulator {
+public final class MM1Simulator implements SimulationRunner<MM1Result> {
 
     private final MM1Config config;
 
